@@ -15,5 +15,7 @@ For finish our simplify work, we did on this map:
 
     3. delete tcp code.
 
-    4. delete struct xio_transport_base: combine xio_transport_base and xio_rdma_transport to xio_transport_handle  
+    4. delete struct xio_transport_base: combine xio_transport_base and xio_rdma_transport to xio_transport_handle
+
+    5. delete struct xio_transport.
 
