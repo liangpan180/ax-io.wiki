@@ -19,3 +19,4 @@ For finish our simplify work, we did on this map:
 
     5. delete struct xio_transport.
 
+    6. delete some #ifdef used less.
